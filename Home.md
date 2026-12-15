@@ -1,24 +1,23 @@
 # Volumetric Cloud
 
-Welcome to the official technical documentation of Volumetric Cloud.
+Welcome to the technical documentation of Volumetric Cloud.
 
 This wiki serves as a central knowledge base for current
-and future developers of the project.
+and future developers.
 
 ## Purpose
 
-The purpose of this documentation is to support the
-development, maintenance and technical handover of
-the Volumetric Cloud system.
+This documentation supports the development, maintenance
+and technical handover of the Volumetric Cloud system.
 
 ## Documentation Structure
 
-- Getting Started
-- Architecture
-- Development
-- Quality & Operations
-- Troubleshooting
-- Handover
+- [Getting Started](Getting-Started)
+- [Architecture](Architecture)
+- [Development](Development)
+- [Quality and Operations](Quality-and-Operations)
+- [Troubleshooting](Troubleshooting)
+- [Handover](Handover)
 
 ## Documentation Status
 
